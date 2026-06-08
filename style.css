@@ -1,0 +1,59 @@
+.wrapper{
+    width: 1100px;
+    height: 520px;
+    border: 10px solid rgb(108, 80, 80);
+    position: relative; 
+}
+
+.pin{
+    width: 275px;
+    height: 300px;
+    border-radius: 15px;
+    border:3px solid rgb(28, 25, 201);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    background-image: url("../consoles.avif");
+}
+
+.pin h2{
+    background-color: rgb(16, 160, 212);
+    text-align: center;
+}
+
+.pin ul{
+    background-color: rgb(103, 83, 194);
+    border-radius: 20px;
+}
+
+.pin2 {
+    width: 275px;
+    height: 250px;
+    border-radius: 15px;
+    border:3px solid rgb(201, 25, 160);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    background-image: url("../mario.jpg");
+}
+
+.pin2 h2{
+    background-color: rgb(16, 160, 212);
+    text-align: center;
+}
+
+.pin2 ul{
+    background-color: rgb(114, 93, 209);
+    border-radius: 20px;
+}
+
+.tea-pin {
+    width: 275px;
+    height: 200px;
+    border-radius: 15px;
+    border: 3px solid rgb(28, 25, 201);
+    position: absolute;
+    background-image: url("gta.jpeg"); 
+    background-size: cover;
+    background-repeat: no-repeat;
+}
